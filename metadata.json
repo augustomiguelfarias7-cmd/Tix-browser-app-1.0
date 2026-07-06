@@ -1,0 +1,6 @@
+{
+  "name": "Tix Browser",
+  "description": "Navegador rápido, seguro e moderno com tema escuro e buscador padrão inteligente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
